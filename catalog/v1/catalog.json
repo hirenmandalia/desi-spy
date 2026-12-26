@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 1,
+  "version": 2,
   "updatedAt": "2026-12-26",
   "headline": null,
   "categories": [
@@ -319,6 +319,7 @@
       "core": true,
       "inMixed": false,
       "releaseAt": "2027-01-01T16:00",
+      "alert": "Mirzapur, Panchayat, The Family Man and more. Who in your group has binged the most?",
       "words": [
         "Panchayat",
         "Mirzapur",
@@ -362,6 +363,7 @@
       "icon": "📼",
       "featured": true,
       "releaseAt": "2027-01-15T18:00",
+      "alert": "Shaktimaan, CID, Jethalal and the shows we grew up on. Daya, darwaza tod do!",
       "words": [
         "Ramayan",
         "Mahabharat",
@@ -497,6 +499,7 @@
       "featured": true,
       "inMixed": false,
       "releaseAt": "2027-01-29T18:00",
+      "alert": "Pani Puri, Biryani, Jalebi and more. Warning: do not play hungry.",
       "words": [
         "Pani Puri",
         "Samosa",
@@ -565,6 +568,7 @@
       "featured": true,
       "inMixed": false,
       "releaseAt": "2027-02-12T18:00",
+      "alert": "Baahubali, Pushpa, Rajinikanth and more. Jhukega nahi!",
       "words": [
         "Baahubali",
         "RRR",
@@ -712,6 +716,7 @@
       "featured": true,
       "inMixed": false,
       "releaseAt": "2027-01-01T18:00",
+      "alert": "Dekh raha hai Binod? Sachiv Ji, Lauki and all of Phulera are in. Tap to play.",
       "words": [
         "Sachiv Ji",
         "Pradhan Ji",
@@ -831,6 +836,7 @@
       "featured": true,
       "inMixed": false,
       "releaseAt": "2027-02-26T18:00",
+      "alert": "Ram, Sita, Hanuman, Lanka and more from the epic. Tap to play.",
       "words": [
         "Ram",
         "Sita",
@@ -982,6 +988,7 @@
       "featured": true,
       "inMixed": false,
       "releaseAt": "2027-03-12T18:00",
+      "alert": "Arjun, Karna, Draupadi, Kurukshetra and more from the epic. Tap to play.",
       "words": [
         "Krishna",
         "Arjun",
